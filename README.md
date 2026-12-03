@@ -67,3 +67,9 @@ Use, modify and run the source locally under the [MIT license](LICENSE). Context
 ## Native Salesforce API companion
 
 Three opt-in native API checks were verified in one approved test org: lead conversion, case closure and required-field rejection, with cleanup. These use Node HTTP in both repos and are separate from synthetic browser coverage. See [setup, evidence and limitations](docs/native-api-companion.md).
+
+## From a starter to your next release
+
+Use the [Salesforce seasonal readiness guide](https://learning.contextqa.com/packaged-application-testing/salesforce-testing/seasonal-release-readiness) to select one critical journey, its roles and the evidence required. Run this starter against its bundled simulation first; adapting it to your sandbox requires reviewed mappings and fresh verification. Existing sample results do not establish readiness for your org.
+
+Keep reviewed outcomes and remaining gaps in the [SX360 community evidence register](https://github.com/contextqa-salesforce/sx360). For help with one real process, [book a Salesforce Release Readiness Review](https://contextqa.com/salesforce-release-testing/). The free starter remains usable without a purchase or booking.
